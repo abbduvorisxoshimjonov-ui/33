@@ -1,0 +1,116 @@
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 250px;
+    background-color: #FFFFFF;
+    box-shadow: -1px 1px 5px #DEDBDB;
+}
+
+.main__text {
+    display: flex;
+
+}
+main{
+    width: 650px;
+    height: 786px;
+    background-color: #FFFFFF;
+    box-shadow: 10px 10px 50px #DEDBDB;
+    margin: auto;
+    border-radius: 50px;
+    margin-top: 46px;
+}
+.main__img{
+    padding-left: 65px;
+    padding-top: 66px;
+}
+.main__h2{
+    color: #F0400F;
+    padding-top: 66px;
+    padding-left: 160px;
+}
+.main__title{
+    display: flex;
+}
+.img2{
+    padding-left: 10px;
+    padding-top: 66px;
+}
+.main__h1{
+    color: #0E0D5D;
+    margin-top: 120px;
+    text-align: center;
+}
+.main2{
+    display: flex;
+    justify-content: center;
+    gap: 82px;
+    background-color: #F5F5F5;
+    border-radius: 20px;
+    margin-right: 53px;
+    margin-left: 64px;
+    margin-top:20px;
+    
+}
+.main2__h2{
+    color: #757575;
+}
+.main2__h22{
+    background-color: white;
+    margin-bottom: 10px;
+    margin-top: 10px;
+    align-items: center;
+    padding-top: 9px;
+    padding-right: 20px;
+    padding-left: 20px;
+    border-radius: 15px;
+
+}
+input{
+    margin-left: 64px;
+    margin-top: 50px;
+    padding-right: 365px;
+    padding-bottom: 35px;
+    border-radius: 20px;
+    outline: none;
+    border: none;
+    background-color: #FAFAFA;
+    position: relative;
+    
+}
+
+.main__input::placeholder{
+    color: #757575B2;
+    position: absolute;
+    margin-left: 50px;
+    margin-top: 17px;   
+}
+.main__input2::placeholder{
+    color: #757575B2;
+    position: absolute;
+    margin-left: 50px;
+    margin-top: 17px;  
+
+}
+.main__img2{
+position: absolute;
+right: 530px;
+top: 680px;
+}
+.main__h222{
+    color: #000000A3;
+    margin-top: 20px;
+    text-align: center;
+}
+button{
+    margin-left:450px;
+    padding-left: 20px;
+    padding-right: 20px;
+    border-radius: 20px;
+    background-color: #F0400F;
+    color: white;
+    margin-top: 20px;
+}
+button:hover{
+    background-color: #F69E86;
+}
